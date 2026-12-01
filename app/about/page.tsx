@@ -29,6 +29,7 @@ const board = [
 ];
 
 const documents = [
+  ["2025 Form 990", "/documents/form-990-2025.pdf"],
   ["2024 audit statement", "/documents/no-audit-december-2024.pdf"],
   ["2023 Form 990", "/documents/form-990-2023.pdf"],
   ["2022 Form 990 — FY 2023", "/documents/form-990-fy-2023.pdf"],

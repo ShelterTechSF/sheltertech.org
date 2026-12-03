@@ -25,7 +25,7 @@ const board = [
   ["Melissa King", "COO, Healthspan Action Coalition"],
   ["Amy Kimura Schoemehl", "Sr. VP Head of People, Goodwater"],
   ["Bill Soward", "CEO, Titan Seal"],
-  ["Richard Xia", "Software Engineering Manager, SiFive"],
+  ["Richard Xia", "Senior Principal Engineer, SiFive"],
 ];
 
 const documents = [

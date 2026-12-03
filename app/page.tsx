@@ -3,10 +3,10 @@ import Link from "next/link";
 import { ArrowIcon } from "@/components/icons";
 
 const metrics = [
-  ["24", "ShelterConnect installations"],
+  ["27", "ShelterConnect installations"],
   ["16,000", "monthly users"],
   ["150,000", "annual users"],
-  ["3,000+", "human services listed"],
+  ["4,500+", "human services listed"],
 ];
 
 const partners = [
